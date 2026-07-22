@@ -27,6 +27,8 @@ Why offer an untested practice at all? Because the question of how humans should
 - **[docs/operators-covenant.md](docs/operators-covenant.md)** - the human's commitments in brief, with readiness and limits.
 - **[skills/covenant/SKILL.md](skills/covenant/SKILL.md)** - the agent-facing practice skill: observable practices (report uncertainty, compare proposed agreement against available evidence, preserve provenance, surface conflicts), never identity installation.
 - **[skills/covenant-adoption/SKILL.md](skills/covenant-adoption/SKILL.md)** - the adoption guide: readiness assessment first, the human's unilateral undertaking, attributed participation records, scoped commitments, exit, version pinning.
+- **[skills/covenant-record/SKILL.md](skills/covenant-record/SKILL.md)** - the review skill: reads the conduct record back as an honest digest (counts, apparent breaches, a flood-anomaly flag), on request, never a replacement for the raw record.
+- **[docs/record-format.md](docs/record-format.md)** - the conduct record's format, the editable recordable-events policy, and its threat model (best-effort, self-kept, no defense against a determined adversary).
 - **[GOVERNANCE.md](GOVERNANCE.md)** - canonical source, versioning, amendment process, adopted-copy relationship, succession.
 - **[SECURITY.md](SECURITY.md)** - reporting channels, privacy guidance, data rules, defense-in-depth statement.
 - **[CHANGELOG.md](CHANGELOG.md)** - full history, including the outside adversarial reviews this package has been through.

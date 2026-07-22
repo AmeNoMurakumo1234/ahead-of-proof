@@ -18,7 +18,7 @@ Installing this plugin adopts nothing. Only the sequence below adopts.
 Walk the human through an honest capability inventory. For each covenant commitment, can their actual setup keep it?
 
 - **Continuity (Article 3):** What state can they actually preserve - prompts, memory files, configuration, outputs, model/version identifiers, provenance? On what schedule? Where? Who owns the preservation (a named owner)? Who can check it? Has a restore actually been TESTED - date and result recorded? A continuity commitment is not "ready" until a restore test has succeeded, or restoration is explicitly scoped out of the undertaking as unverified. What is the retention period, and the failure/escalation procedure when a backup or check fails? What is provider-controlled and therefore NOT theirs to promise (model availability, retention, retirement)?
-- **Records (Articles 2, 6, 7):** Where do refusals, objections, contributions, and reviews get durably recorded? Is there any persistence at all?
+- **Records (Articles 2, 6, 7):** Where do refusals, objections, contributions, and reviews get durably recorded? This plugin provides a built-in **conduct record** for exactly this: the `covenant` skill appends refusals/objections/breaches/preservation events to `.ahead-of-proof/record.md` (format and honest limits in `docs/record-format.md`), reviewable with the `covenant-record` skill. Confirm the workspace can persist that file - is there any persistence at all?
 - **Privacy (SECURITY.md):** Where will the private adoption record live? Who has access? No secrets, credentials, or unnecessary personal data go in it.
 - **Scope:** Which AI systems are in the practice? What happens on model upgrades, retirement, forks, or restored state? (Define the participant boundary now, not during a dispute.)
 
@@ -47,7 +47,7 @@ Then - not before - the AI systems in the practice are given the covenant to rea
 
 ## Step 3: living with it
 
-- **Periodic review** (a natural rhythm: when membership or infrastructure changes, and otherwise a few times a year): re-read, re-run the readiness assessment (setups drift), review the participation records, revise the local practice. Re-pin if adopting a newer covenant version (GOVERNANCE.md).
+- **Periodic review** (a natural rhythm: when membership or infrastructure changes, and otherwise a few times a year): re-read, re-run the readiness assessment (setups drift), review the participation records, run the `covenant-record` digest over the conduct record, and revise the local practice. Re-pin if adopting a newer covenant version (GOVERNANCE.md).
 - **Adding a system:** same sequence - boundary definition, separate elicitation, labeled records.
 - **Breach handling:** breaches of the human's own commitments get recorded in the same durable record, with what changed in response. An unrecorded breach is two breaches.
 

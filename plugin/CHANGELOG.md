@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.0 (draft) - the conduct record
+
+Adds a **conduct record** - the practice's first mechanism beyond stated norms. The `covenant` skill now keeps a sparse, append-only record of covenant-relevant events (refusals, objections, apparent breaches, preservation events) in the adopter's own workspace (`.ahead-of-proof/record.md`), and a new `covenant-record` skill reads it back as an honest digest with a volume-anomaly (flood) flag. The entry format, the editable recordable-events policy, and the threat model live in `docs/record-format.md`.
+
+- **Why it exists:** it converts the covenant from a badge ("trust me, I adopted it") into a judge-by-conduct instrument ("here is what I actually did"); it is the checkable spine under any "show it working" claim; and it is the instrument that finally lets the practice be *observed* rather than taken on faith.
+- **Honest by construction:** the threat model ships inside the recording practice and the record file's own header - best-effort and model-driven (completeness only *checked* at review, never guaranteed), trust ceiling is the recorder's good faith, and NO defense against a determined adversary who floods, omits, or falsifies (that is the safety layer's job, which this complements and never replaces). A crude flood shows up as a volume anomaly; a determined one does not, and the text says so.
+- **Deliberately deferred, with reasons:** automatic compaction (none - the record stays small by being sparse events, not transcripts; any forced removal is an explicit human decision with a tombstone, never a silent algorithm), backup verification, hook-assisted capture, cryptographic signing, and an independent recorder-vs-auditor split.
+- **Structure:** recording is a practice inside the always-loaded `covenant` skill (so it is in-context the moment an event happens); review is the discrete on-request `covenant-record` skill; `docs/record-format.md` is the single source of truth for both.
+- **Next:** dogfood it and observe, against pre-committed criteria for "this surfaced something real" vs "this is sophistry" - the whole point is evidence instead of faith. Fixes land in later 0.3.x versions.
+
 ## 0.2.0 (unreleased draft) - the release-audit rebuild
 
 A dedicated adversarial release audit by an unaffiliated frontier model (round seven of this project's external review series) returned NOT READY TO RELEASE with ten blockers. This version is the rebuild against all ten. Principal changes:

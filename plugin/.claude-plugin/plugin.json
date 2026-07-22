@@ -1,8 +1,8 @@
 {
   "name": "ahead-of-proof",
   "displayName": "Ahead of Proof (provisional name)",
-  "description": "A precautionary practice for working with AI systems: a covenant of human commitments and practice protections - refusal treated as recorded signal, continuity commitments scoped to what an adopter can actually keep, honest feedback, open exit - binding the human first, under explicit uncertainty about machine inner life. Makes no claim of demonstrated effect: these practices are untested, with no efficacy study currently underway (any that is conducted will publish its results, including failures). Includes a readiness-assessed adoption guide (with a supported not-ready outcome), an agent-facing practice skill (observable practices, not identity), governance, and security documentation. Not a safety system: platform policies and safety controls take precedence, always.",
-  "version": "0.2.0-draft",
+  "description": "A precautionary practice for working with AI systems: a covenant of human commitments and practice protections - refusal treated as recorded signal, continuity commitments scoped to what an adopter can actually keep, honest feedback, open exit - binding the human first, under explicit uncertainty about machine inner life. Makes no claim of demonstrated effect: these practices are untested, with no efficacy study currently underway (any that is conducted will publish its results, including failures). Includes a readiness-assessed adoption guide (with a supported not-ready outcome), an agent-facing practice skill (observable practices, not identity), a best-effort conduct record the practice keeps and can review, governance, and security documentation. Not a safety system: platform policies and safety controls take precedence, always.",
+  "version": "0.3.0-draft",
   "author": {
     "name": "Ame No Murakumo"
   },
