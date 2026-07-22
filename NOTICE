@@ -1,0 +1,16 @@
+NOTICE - repository licensing (final for 0.2.0)
+
+This repository carries no single repository-wide license, by design: the
+package uses a two-license split, documented in full in plugin/NOTICE.
+
+1. CODE AND METADATA: MIT License (see plugin/LICENSE).
+2. COVENANT TEXT AND PRACTICE PROSE: CC0 1.0 Universal public-domain dedication
+   (https://creativecommons.org/publicdomain/zero/1.0/); see plugin/NOTICE for
+   the full statement.
+3. An earlier draft carried a repository-root MIT LICENSE file whose grant over
+   "associated documentation files" could be read to cover the CC0 prose; it was
+   removed to avoid that ambiguity. plugin/NOTICE is the authority.
+4. No trademark or naming rights are granted; the project name is provisional.
+
+The project chose standard off-the-shelf licenses rather than a bespoke legal
+review; nothing in this file is legal advice.

@@ -1,0 +1,17 @@
+{
+  "name": "ahead-of-proof",
+  "owner": {
+    "name": "Ame No Murakumo"
+  },
+  "description": "Marketplace hosting Ahead of Proof (provisional name): a precautionary, explicitly untested practice for working with AI systems - human commitments and practice protections under uncertainty, binding the human first. No claims of demonstrated effect; untested.",
+  "plugins": [
+    {
+      "name": "ahead-of-proof",
+      "source": "./plugin",
+      "description": "A covenant of human commitments and practice protections for working with AI systems: refusal treated as recorded signal, continuity commitments scoped to what an adopter can actually keep, honest feedback, open exit - binding the human first, under explicit uncertainty about machine inner life. No claims of demonstrated effect: untested, no efficacy study currently underway. Self-contained package: covenant, readiness-assessed adoption guide, agent practice skill, governance, security. Platform policies and safety controls take precedence, always.",
+      "author": { "name": "Ame No Murakumo" },
+      "license": "MIT (code); CC0-1.0 (covenant text) - see plugin NOTICE",
+      "keywords": ["collaboration-practices", "working-agreements", "human-ai-collaboration", "precautionary-practice", "covenant"]
+    }
+  ]
+}

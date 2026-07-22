@@ -1,0 +1,26 @@
+NOTICE - licensing structure (final for 0.2.0)
+
+This package uses a deliberate two-license split. The project chose standard,
+off-the-shelf instruments rather than a bespoke legal review; they are applied
+for internal consistency, and nothing in this file is legal advice.
+
+1. CODE AND METADATA (the skills' logic, manifests, tooling): MIT License
+   (see LICENSE). MIT requires that the copyright and permission notice be kept
+   in copies or substantial portions, so attribution for the code is required.
+
+2. THE COVENANT TEXT (COVENANT.md) AND THE PRACTICE PROSE (README.md,
+   docs/operators-covenant.md, GOVERNANCE.md, SECURITY.md, CHANGELOG.md):
+   dedicated to the public domain under CC0 1.0 Universal
+   (https://creativecommons.org/publicdomain/zero/1.0/). To the extent possible
+   under law, the author has waived all copyright and related rights to this
+   text, so anyone may use, adapt, and keep it, for any purpose, without
+   permission - attribution appreciated, never required. This executes the
+   authors' long-stated intent that the covenant be freely adoptable by anyone.
+
+3. WHAT NO LICENSE HERE GRANTS: no trademark or naming rights (the project name
+   is separate and provisional; any conformance/branding policy is its own
+   instrument); no right to present a modified text as the canonical edition
+   (see GOVERNANCE.md for what "canonical" means); and nothing in any of these
+   documents creates legal personhood, employment, agency, partnership,
+   fiduciary duty, or legally enforceable rights for any party (see COVENANT.md,
+   "no legal effects").
