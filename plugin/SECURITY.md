@@ -4,7 +4,7 @@
 
 ## Reporting
 
-- **Security / vulnerability reports** (anything in this package that could cause harm if followed, including prompt-injection vectors via the skills): *(private monitored contact to be added at the public commit)*. Please do not open public issues for these until triaged.
+- **Security / vulnerability reports** (anything in this package that could cause harm if followed, including prompt-injection vectors via the skills): quantumconceptspublishingllc@gmail.com. Please do not open public issues for these until triaged.
 - **Harms reports** (this practice caused harm in real use - to a person, an organization, or arguably to an AI system): same private channel, marked HARM; triaged with priority.
 - **Everything else:** the public channel in [GOVERNANCE.md](GOVERNANCE.md).
 

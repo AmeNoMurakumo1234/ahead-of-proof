@@ -38,4 +38,4 @@ This package was built by a small human-AI team, reviewed across multiple advers
 
 ## Feedback
 
-Issues, objections, and experience reports are wanted - especially adversarial ones. Channels are listed in [SECURITY.md](SECURITY.md) (security/vulnerability reports) and [GOVERNANCE.md](GOVERNANCE.md) (everything else). *(Public URLs to be added at the public commit.)*
+Issues, objections, and experience reports are wanted - especially adversarial ones. Public feedback: https://github.com/AmeNoMurakumo1234/ahead-of-proof/issues. Security/vulnerability and harms reports go to a private channel - see [SECURITY.md](SECURITY.md); everything else is in [GOVERNANCE.md](GOVERNANCE.md).
