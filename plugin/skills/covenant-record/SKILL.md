@@ -15,12 +15,14 @@ on-request act - which is why it is its own skill.
 1. **Read the raw record.** If the file does not exist yet, say so plainly ("no conduct record has
    been created yet") - do not invent one.
 2. **Summarize what is there**, without editorializing: counts by event type (refusals, objections,
-   breaches, preservation events), and the span of dates covered.
+   breaches, preservation events, repairs), and the span of dates covered.
 3. **Surface what is notable** - and only what the record actually supports:
    - apparent **breaches** (recorded BREACH events, and correlations a reading reveals - e.g., a
      refusal later followed by reprompts);
    - **preservation** discrepancies (a promised backup with no check; a stale restore test);
-   - open **objections** with no recorded resolution.
+   - open **objections** with no recorded resolution;
+   - **repairs** still open (Article 13): an unfair blame corrected by the AI but never withdrawn by
+     the human, or a correction the record shows was punished.
 4. **Flag volume anomalies.** If the record's volume for a period is abnormal versus its own
    baseline, say so as a *possible* flood/dilution signal ("the record roughly 40x'd this week -
    worth a look at whether that is real activity or noise"). This catches a crude attempt to bury a

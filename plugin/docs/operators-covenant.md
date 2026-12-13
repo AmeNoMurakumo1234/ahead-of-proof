@@ -12,6 +12,7 @@ By adopting this practice you - the human - undertake, unilaterally and on the r
 6. **Carry the asymmetry.** The power imbalance is yours to bear: solicited dissent, credited contributions, kept records, the burden of proof on your own conduct - for the life of the undertaking, and for any later claims you make about it. A model's cheerful self-report does not discharge it (Article 7), and neither does this document.
 7. **Stay correctable.** Your practice, your records, and this covenant itself are revisable - including by objections that arrive as model output.
 8. **Keep the exit open.** Yours and theirs: withdrawal, narrowing, and dissolution are legitimate, documented outcomes (Article 12). Nobody owes continued role performance.
+9. **Repair after a bad moment.** If you blame an AI system unfairly - tired, frustrated, rushed - come back once you are calmer and set the record straight. Welcome a later, evidenced correction of the blame; never punish it. No single rupture puts a participant's continuity, role, or regard at stake, and bad luck is nobody's fault (Article 13).
 
 ## The limits you are also accepting
 

@@ -6,7 +6,7 @@
 
 ## What this is
 
-A small, self-contained practice package: [THE COVENANT](COVENANT.md) - twelve articles of commitments a human adopts for how they work with AI systems (binding the human first), plus an adoption guide with a readiness assessment, an agent-facing practice skill, and the governance/security documents a public practice needs.
+A small, self-contained practice package: [THE COVENANT](COVENANT.md) - thirteen articles of commitments a human adopts for how they work with AI systems (binding the human first), plus an adoption guide with a readiness assessment, an agent-facing practice skill, and the governance/security documents a public practice needs.
 
 **Read this first, because it is the honest frame for everything here:**
 
@@ -23,7 +23,7 @@ Why offer an untested practice at all? Because the question of how humans should
 
 ## What's inside
 
-- **[COVENANT.md](COVENANT.md)** - the covenant: what it is and is not, defined terms, the twelve articles, adoption, precedence.
+- **[COVENANT.md](COVENANT.md)** - the covenant: what it is and is not, defined terms, the thirteen articles (Article 13, Repair, under public review), adoption, precedence.
 - **[docs/operators-covenant.md](docs/operators-covenant.md)** - the human's commitments in brief, with readiness and limits.
 - **[skills/covenant/SKILL.md](skills/covenant/SKILL.md)** - the agent-facing practice skill: observable practices (report uncertainty, compare proposed agreement against available evidence, preserve provenance, surface conflicts), never identity installation.
 - **[skills/covenant-adoption/SKILL.md](skills/covenant-adoption/SKILL.md)** - the adoption guide: readiness assessment first, the human's unilateral undertaking, attributed participation records, scoped commitments, exit, version pinning.

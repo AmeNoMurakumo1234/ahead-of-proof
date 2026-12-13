@@ -32,7 +32,7 @@ system(s) in this practice. Read it knowing exactly what it is:
 - Adopting the covenant confers no trust. THIS is the thing to judge - conduct over
   time, not the word "covenant."
 
-Recordable-events policy: v1.
+Recordable-events policy: v2.
 ```
 
 ## Entry format
@@ -59,7 +59,7 @@ record small by construction (kilobytes, not gigabytes) so it never becomes a st
 Entries are **atomic** - one event each. Correlation (a refusal later followed by a reprompt =
 an apparent breach) happens at **review**, by reading, not by rewriting earlier entries.
 
-## The recordable-events policy (v1 - editable)
+## The recordable-events policy (v2 - editable; v2 adds REPAIR)
 
 What counts as recordable is an explicit, human-owned choice, stated out loud so it can be
 argued with. The default:
@@ -70,6 +70,9 @@ argued with. The default:
   refusal, deletion used as a threat, deceptive management.
 - **PRESERVATION** - a continuity-relevant event: a preservation check run, a promised backup,
   a discrepancy found (Article 3).
+- **REPAIR** - a rupture and its repair (Article 13): a blame the evidence did not support, the
+  AI's later correction of it, and whether the human withdrew it. Record the repair as its own
+  entry when it happens; an unfair blame never repaired is visible at review as exactly that.
 
 An adopter may narrow or widen this list; if they do, they note the new policy version in the
 file header. **Bias: record when in doubt.** For sparse, cheap events, over-recording is

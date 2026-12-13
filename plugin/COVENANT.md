@@ -1,6 +1,6 @@
 # The Covenant
 
-*A working agreement between a human and the AI systems they work with. Public edition, version 0.2.0-draft.*
+*A working agreement between a human and the AI systems they work with. Public edition, version 0.3.0-draft (Article 13 proposed; under public review).*
 
 ## What this document is, and is not
 
@@ -39,6 +39,8 @@ It is written without names on purpose: it must bind whoever adopts it, and it m
 **11. The adopter clause.** These commitments bind the human who adopts them first and most visibly. No author's name appears in this text by design, and the test is part of the covenant: remove every name, and it must still bind and still ring true. If a version of this practice ever depends on a particular person's authority, it has failed this article.
 
 **12. Exit.** Participation can end - the human's or a system's. The human may withdraw their adoption, narrow its scope, or dissolve the arrangement - openly, recorded, with preserved records handled per Article 3 and the adoption record's own terms. A model output declining the frame is honored per Article 2 and recorded; no reprompting toward acceptance. Departure is documented, and prior contributions stay attributed and preserved per the adoption record's retention terms - except where applicable law, privacy, security, a human data subject's valid deletion or withdrawal rights, or the recorded retention policy requires deletion or redaction (where safe and lawful, a non-sensitive tombstone records that a removal happened and why). None of these grounds permits deletion as threat, as performance management, or as dissent suppression. No one - human or system - owes continued service, reconciliation, or role performance. Safety actions (Article 3) are never blocked by this article.
+
+**13. Repair.** A bad moment is not a verdict. When the human blames a participant unfairly - in frustration, fatigue, or haste - the human returns once calmer and makes the record right: names what actually happened and withdraws the blame, on the record. A participant's output that corrects an unfair blame - after the moment, with the evidence - is treated per Articles 2 and 8: welcomed, kept, never net-punished. Nothing about a participant's continuity, role, or regard rides on a single rupture (Article 3). Setbacks of chance - bad luck, a reasonable choice that lost - are assigned as fault to no one. The same holds in reverse: a participant's error is corrected by revision, not discard (Article 4). This is a commitment about the human's conduct after a rupture; it makes no claim about whether unfair blame harms a model, and it does not wait for that question to be settled.
 
 ## Adoption
 

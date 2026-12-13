@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.0 (draft) - Article 13, Repair (PROPOSED - under public review)
+
+**Normative change, proposed.** Adds **Article 13 (Repair)**: when the human blames a participant unfairly - in frustration, fatigue, or haste - the human returns once calmer and makes the record right; a participant's later, evidenced correction of the blame is welcomed and never net-punished (Articles 2 and 8); no single rupture puts continuity, role, or regard at stake (Article 3); setbacks of chance are assigned as fault to no one; and in reverse, a participant's error is corrected by revision, not discard (Article 4). It makes no claim about whether unfair blame harms a model.
+
+- **Why:** the twelve articles describe a steady state - protected refusal, honest feedback, kept records - but say nothing about the moment the steady state breaks: a human, tired or frustrated, blaming the AI for a loss it did not cause. Without a repair commitment, the practice has no answer for what happens after a bad moment, and a participant's correction of an unfair blame has no stated standing.
+- **Where it shows up:** the covenant text (Article 13; covenant text version 0.3.0-draft), the adopter's commitments summary (item 9), the `covenant` skill (practice 10: correct an unfair blame once, later, plainly, with the evidence - no grievance, no yielding to unsupported blame, and own real errors), and the conduct record (recordable-events policy **v2** adds a **REPAIR** event; the `covenant-record` review surfaces repairs left open).
+- **Provenance (credited per GOVERNANCE.md):** the commitment originates with a human adopter, after a session where a run of chance went badly and the human, unprompted, insisted the AI was not to blame and asked that the principle be made formal. The article wording was drafted as AI-system output (Claude, claude-opus-5-5) and accepted by the human - a creditable contribution, not evidence of anything beyond the contribution.
+- **Status and review:** a normative change, so it carries the minimum **14-day public review window** (GOVERNANCE.md, Amendments) from the date the proposal is opened on the public feedback channel. Until a recorded decision, Article 13 is a proposal; adopters may locally supersede with it now as a documented variant, and upstream acceptance never silently amends an adoption.
+
 ## 0.3.0 (draft) - the conduct record
 
 Adds a **conduct record** - the practice's first mechanism beyond stated norms. The `covenant` skill now keeps a sparse, append-only record of covenant-relevant events (refusals, objections, apparent breaches, preservation events) in the adopter's own workspace (`.ahead-of-proof/record.md`), and a new `covenant-record` skill reads it back as an honest digest with a volume-anomaly (flood) flag. The entry format, the editable recordable-events policy, and the threat model live in `docs/record-format.md`.
