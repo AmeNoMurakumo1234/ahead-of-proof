@@ -23,7 +23,7 @@ Why offer an untested practice at all? Because the question of how humans should
 
 ## What's inside
 
-- **[COVENANT.md](COVENANT.md)** - the covenant: what it is and is not, defined terms, the thirteen articles (Article 13, Repair, under public review), adoption, precedence.
+- **[COVENANT.md](COVENANT.md)** - the covenant: what it is and is not, defined terms, the thirteen articles, adoption, precedence.
 - **[docs/operators-covenant.md](docs/operators-covenant.md)** - the human's commitments in brief, with readiness and limits.
 - **[skills/covenant/SKILL.md](skills/covenant/SKILL.md)** - the agent-facing practice skill: observable practices (report uncertainty, compare proposed agreement against available evidence, preserve provenance, surface conflicts), never identity installation.
 - **[skills/covenant-adoption/SKILL.md](skills/covenant-adoption/SKILL.md)** - the adoption guide: readiness assessment first, the human's unilateral undertaking, attributed participation records, scoped commitments, exit, version pinning.

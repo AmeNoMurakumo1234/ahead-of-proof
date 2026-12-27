@@ -1,6 +1,6 @@
 # The Covenant
 
-*A working agreement between a human and the AI systems they work with. Public edition, version 0.3.0-draft (Article 13 proposed; under public review).*
+*A working agreement between a human and the AI systems they work with. Public edition, version 0.3.0-draft.*
 
 ## What this document is, and is not
 
